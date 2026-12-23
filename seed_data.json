@@ -1,0 +1,1717 @@
+{
+    "roles": [
+        {
+            "id": 1,
+            "name": "Владелец"
+        },
+        {
+            "id": 2,
+            "name": "Резидент"
+        },
+        {
+            "id": 3,
+            "name": "Гость"
+        }
+    ],
+    "users": [
+        {
+            "id": 1,
+            "username": "alex_owner",
+            "email": "alex@smarthome.ru"
+        },
+        {
+            "id": 2,
+            "username": "maria_res",
+            "email": "maria@smarthome.ru"
+        },
+        {
+            "id": 3,
+            "username": "ivan_guest",
+            "email": "ivan@smarthome.ru"
+        },
+        {
+            "id": 4,
+            "username": "dmitry_host",
+            "email": "dmitry@smarthome.ru"
+        }
+    ],
+    "homes": [
+        {
+            "id": 1,
+            "name": "Городская квартира",
+            "address": "ул. Ленина, д. 15, кв. 42"
+        },
+        {
+            "id": 2,
+            "name": "Загородный коттедж",
+            "address": "пос. Сосновый Бор, уч. 7"
+        }
+    ],
+    "home_members": [
+        {
+            "user_id": 1,
+            "home_id": 1,
+            "role_id": 1
+        },
+        {
+            "user_id": 2,
+            "home_id": 1,
+            "role_id": 2
+        },
+        {
+            "user_id": 3,
+            "home_id": 1,
+            "role_id": 3
+        },
+        {
+            "user_id": 4,
+            "home_id": 2,
+            "role_id": 1
+        },
+        {
+            "user_id": 1,
+            "home_id": 2,
+            "role_id": 3
+        }
+    ],
+    "rooms": [
+        {
+            "id": 1,
+            "home_id": 1,
+            "name": "Прихожая"
+        },
+        {
+            "id": 2,
+            "home_id": 1,
+            "name": "Гостиная"
+        },
+        {
+            "id": 3,
+            "home_id": 1,
+            "name": "Спальня"
+        },
+        {
+            "id": 4,
+            "home_id": 1,
+            "name": "Кухня"
+        },
+        {
+            "id": 5,
+            "home_id": 2,
+            "name": "Терраса"
+        },
+        {
+            "id": 6,
+            "home_id": 2,
+            "name": "Котельная"
+        }
+    ],
+    "device_types": [
+        {
+            "id": 1,
+            "name": "Умная лампа"
+        },
+        {
+            "id": 2,
+            "name": "Датчик движения"
+        },
+        {
+            "id": 3,
+            "name": "Датчик климата"
+        },
+        {
+            "id": 4,
+            "name": "Умная розетка"
+        },
+        {
+            "id": 5,
+            "name": "Умный замок"
+        }
+    ],
+    "devices": [
+        {
+            "id": 1,
+            "room_id": 1,
+            "type_id": 5,
+            "min_role_id": 1,
+            "name": "Входной замок Aqara",
+            "is_online": true
+        },
+        {
+            "id": 2,
+            "room_id": 1,
+            "type_id": 2,
+            "min_role_id": 2,
+            "name": "Датчик движения Прихожая",
+            "is_online": true
+        },
+        {
+            "id": 3,
+            "room_id": 1,
+            "type_id": 1,
+            "min_role_id": 3,
+            "name": "Свет в прихожей",
+            "is_online": true
+        },
+        {
+            "id": 4,
+            "room_id": 2,
+            "type_id": 1,
+            "min_role_id": 3,
+            "name": "Люстра Гостиная",
+            "is_online": true
+        },
+        {
+            "id": 5,
+            "room_id": 2,
+            "type_id": 3,
+            "min_role_id": 3,
+            "name": "Термометр Гостиная",
+            "is_online": true
+        },
+        {
+            "id": 6,
+            "room_id": 3,
+            "type_id": 1,
+            "min_role_id": 2,
+            "name": "Ночник Спальня",
+            "is_online": true
+        },
+        {
+            "id": 7,
+            "room_id": 4,
+            "type_id": 4,
+            "min_role_id": 2,
+            "name": "Розетка Кофемашина",
+            "is_online": true
+        },
+        {
+            "id": 8,
+            "room_id": 4,
+            "type_id": 3,
+            "min_role_id": 3,
+            "name": "Датчик влажности Кухня",
+            "is_online": false
+        },
+        {
+            "id": 9,
+            "room_id": 5,
+            "type_id": 1,
+            "min_role_id": 3,
+            "name": "Гирлянда Терраса",
+            "is_online": true
+        },
+        {
+            "id": 10,
+            "room_id": 6,
+            "type_id": 3,
+            "min_role_id": 1,
+            "name": "Датчик температуры Котёл",
+            "is_online": true
+        },
+        {
+            "id": 11,
+            "room_id": 6,
+            "type_id": 4,
+            "min_role_id": 1,
+            "name": "Насос отопления",
+            "is_online": true
+        }
+    ],
+    "device_parameters": [
+        {
+            "id": 1,
+            "device_id": 1,
+            "param_name": "lock_state",
+            "param_value": "locked"
+        },
+        {
+            "id": 2,
+            "device_id": 3,
+            "param_name": "power",
+            "param_value": "off"
+        },
+        {
+            "id": 3,
+            "device_id": 3,
+            "param_name": "brightness",
+            "param_value": "80"
+        },
+        {
+            "id": 4,
+            "device_id": 4,
+            "param_name": "power",
+            "param_value": "on"
+        },
+        {
+            "id": 5,
+            "device_id": 4,
+            "param_name": "color_temp",
+            "param_value": "4000K"
+        },
+        {
+            "id": 6,
+            "device_id": 5,
+            "param_name": "temperature",
+            "param_value": "23.4"
+        },
+        {
+            "id": 7,
+            "device_id": 5,
+            "param_name": "humidity",
+            "param_value": "45"
+        },
+        {
+            "id": 8,
+            "device_id": 7,
+            "param_name": "power",
+            "param_value": "on"
+        },
+        {
+            "id": 9,
+            "device_id": 7,
+            "param_name": "voltage",
+            "param_value": "224"
+        },
+        {
+            "id": 10,
+            "device_id": 10,
+            "param_name": "temperature",
+            "param_value": "58.2"
+        }
+    ],
+    "scenarios": [
+        {
+            "id": 1,
+            "home_id": 1,
+            "name": "Ночной свет в прихожей",
+            "trigger_device_id": 2,
+            "condition_expr": "motion == 1 AND time BETWEEN 18:00 AND 06:00",
+            "target_device_id": 3,
+            "action_cmd": "turn_on_2min",
+            "is_active": true
+        },
+        {
+            "id": 2,
+            "home_id": 1,
+            "name": "Утренний кофе",
+            "trigger_device_id": 2,
+            "condition_expr": "motion == 1 AND time BETWEEN 07:00 AND 09:00",
+            "target_device_id": 7,
+            "action_cmd": "turn_on",
+            "is_active": true
+        },
+        {
+            "id": 3,
+            "home_id": 2,
+            "name": "Защита котла от перегрева",
+            "trigger_device_id": 10,
+            "condition_expr": "temperature > 75.0",
+            "target_device_id": 11,
+            "action_cmd": "turn_off_emergency",
+            "is_active": true
+        }
+    ],
+    "events": [
+        {
+            "id": 1,
+            "device_id": 10,
+            "event_type": "temperature_reading",
+            "event_value": "51.1",
+            "created_at": "2026-12-13 19:09:12"
+        },
+        {
+            "id": 2,
+            "device_id": 3,
+            "event_type": "state_changed",
+            "event_value": "on",
+            "created_at": "2026-12-13 19:50:12"
+        },
+        {
+            "id": 3,
+            "device_id": 7,
+            "event_type": "power_consumption_w",
+            "event_value": "702",
+            "created_at": "2026-12-13 20:20:12"
+        },
+        {
+            "id": 4,
+            "device_id": 7,
+            "event_type": "power_consumption_w",
+            "event_value": "322",
+            "created_at": "2026-12-13 21:15:12"
+        },
+        {
+            "id": 5,
+            "device_id": 2,
+            "event_type": "motion_detected",
+            "event_value": "1",
+            "created_at": "2026-12-13 22:06:12"
+        },
+        {
+            "id": 6,
+            "device_id": 7,
+            "event_type": "power_consumption_w",
+            "event_value": "322",
+            "created_at": "2026-12-13 22:39:12"
+        },
+        {
+            "id": 7,
+            "device_id": 3,
+            "event_type": "state_changed",
+            "event_value": "off",
+            "created_at": "2026-12-13 23:29:12"
+        },
+        {
+            "id": 8,
+            "device_id": 5,
+            "event_type": "temperature_reading",
+            "event_value": "23.9",
+            "created_at": "2026-12-14 00:12:12"
+        },
+        {
+            "id": 9,
+            "device_id": 3,
+            "event_type": "state_changed",
+            "event_value": "on",
+            "created_at": "2026-12-14 01:03:12"
+        },
+        {
+            "id": 10,
+            "device_id": 5,
+            "event_type": "humidity_reading",
+            "event_value": "36",
+            "created_at": "2026-12-14 01:49:12"
+        },
+        {
+            "id": 11,
+            "device_id": 5,
+            "event_type": "temperature_reading",
+            "event_value": "25.4",
+            "created_at": "2026-12-14 02:33:12"
+        },
+        {
+            "id": 12,
+            "device_id": 10,
+            "event_type": "temperature_reading",
+            "event_value": "48.3",
+            "created_at": "2026-12-14 03:14:12"
+        },
+        {
+            "id": 13,
+            "device_id": 3,
+            "event_type": "state_changed",
+            "event_value": "on",
+            "created_at": "2026-12-14 03:57:12"
+        },
+        {
+            "id": 14,
+            "device_id": 3,
+            "event_type": "state_changed",
+            "event_value": "off",
+            "created_at": "2026-12-14 04:45:12"
+        },
+        {
+            "id": 15,
+            "device_id": 2,
+            "event_type": "motion_detected",
+            "event_value": "1",
+            "created_at": "2026-12-14 05:32:12"
+        },
+        {
+            "id": 16,
+            "device_id": 10,
+            "event_type": "temperature_reading",
+            "event_value": "73.2",
+            "created_at": "2026-12-14 06:22:12"
+        },
+        {
+            "id": 17,
+            "device_id": 5,
+            "event_type": "humidity_reading",
+            "event_value": "59",
+            "created_at": "2026-12-14 06:50:12"
+        },
+        {
+            "id": 18,
+            "device_id": 5,
+            "event_type": "humidity_reading",
+            "event_value": "59",
+            "created_at": "2026-12-14 07:39:12"
+        },
+        {
+            "id": 19,
+            "device_id": 3,
+            "event_type": "state_changed",
+            "event_value": "off",
+            "created_at": "2026-12-14 08:25:12"
+        },
+        {
+            "id": 20,
+            "device_id": 5,
+            "event_type": "temperature_reading",
+            "event_value": "25.9",
+            "created_at": "2026-12-14 09:16:12"
+        },
+        {
+            "id": 21,
+            "device_id": 2,
+            "event_type": "motion_detected",
+            "event_value": "1",
+            "created_at": "2026-12-14 10:09:12"
+        },
+        {
+            "id": 22,
+            "device_id": 5,
+            "event_type": "humidity_reading",
+            "event_value": "52",
+            "created_at": "2026-12-14 10:49:12"
+        },
+        {
+            "id": 23,
+            "device_id": 10,
+            "event_type": "temperature_reading",
+            "event_value": "53.3",
+            "created_at": "2026-12-14 11:24:12"
+        },
+        {
+            "id": 24,
+            "device_id": 2,
+            "event_type": "motion_detected",
+            "event_value": "1",
+            "created_at": "2026-12-14 12:04:12"
+        },
+        {
+            "id": 25,
+            "device_id": 7,
+            "event_type": "power_consumption_w",
+            "event_value": "601",
+            "created_at": "2026-12-14 12:59:12"
+        },
+        {
+            "id": 26,
+            "device_id": 2,
+            "event_type": "motion_detected",
+            "event_value": "1",
+            "created_at": "2026-12-14 13:39:12"
+        },
+        {
+            "id": 27,
+            "device_id": 2,
+            "event_type": "motion_detected",
+            "event_value": "1",
+            "created_at": "2026-12-14 14:21:12"
+        },
+        {
+            "id": 28,
+            "device_id": 10,
+            "event_type": "temperature_reading",
+            "event_value": "62.4",
+            "created_at": "2026-12-14 15:05:12"
+        },
+        {
+            "id": 29,
+            "device_id": 5,
+            "event_type": "temperature_reading",
+            "event_value": "21.1",
+            "created_at": "2026-12-14 15:53:12"
+        },
+        {
+            "id": 30,
+            "device_id": 5,
+            "event_type": "temperature_reading",
+            "event_value": "25.1",
+            "created_at": "2026-12-14 16:34:12"
+        },
+        {
+            "id": 31,
+            "device_id": 10,
+            "event_type": "temperature_reading",
+            "event_value": "52.6",
+            "created_at": "2026-12-14 17:26:12"
+        },
+        {
+            "id": 32,
+            "device_id": 4,
+            "event_type": "state_changed",
+            "event_value": "on",
+            "created_at": "2026-12-14 18:20:12"
+        },
+        {
+            "id": 33,
+            "device_id": 5,
+            "event_type": "temperature_reading",
+            "event_value": "21.5",
+            "created_at": "2026-12-14 19:03:12"
+        },
+        {
+            "id": 34,
+            "device_id": 5,
+            "event_type": "temperature_reading",
+            "event_value": "21.6",
+            "created_at": "2026-12-14 19:50:12"
+        },
+        {
+            "id": 35,
+            "device_id": 2,
+            "event_type": "motion_detected",
+            "event_value": "1",
+            "created_at": "2026-12-14 20:20:12"
+        },
+        {
+            "id": 36,
+            "device_id": 5,
+            "event_type": "temperature_reading",
+            "event_value": "24.7",
+            "created_at": "2026-12-14 21:22:12"
+        },
+        {
+            "id": 37,
+            "device_id": 7,
+            "event_type": "power_consumption_w",
+            "event_value": "924",
+            "created_at": "2026-12-14 22:01:12"
+        },
+        {
+            "id": 38,
+            "device_id": 7,
+            "event_type": "power_consumption_w",
+            "event_value": "656",
+            "created_at": "2026-12-14 22:54:12"
+        },
+        {
+            "id": 39,
+            "device_id": 4,
+            "event_type": "state_changed",
+            "event_value": "off",
+            "created_at": "2026-12-14 23:19:12"
+        },
+        {
+            "id": 40,
+            "device_id": 3,
+            "event_type": "state_changed",
+            "event_value": "off",
+            "created_at": "2026-12-15 00:05:12"
+        },
+        {
+            "id": 41,
+            "device_id": 5,
+            "event_type": "temperature_reading",
+            "event_value": "21.4",
+            "created_at": "2026-12-15 01:09:12"
+        },
+        {
+            "id": 42,
+            "device_id": 10,
+            "event_type": "temperature_reading",
+            "event_value": "76.5",
+            "created_at": "2026-12-15 01:51:12"
+        },
+        {
+            "id": 43,
+            "device_id": 5,
+            "event_type": "temperature_reading",
+            "event_value": "23.6",
+            "created_at": "2026-12-15 02:39:12"
+        },
+        {
+            "id": 44,
+            "device_id": 2,
+            "event_type": "motion_detected",
+            "event_value": "1",
+            "created_at": "2026-12-15 03:04:12"
+        },
+        {
+            "id": 45,
+            "device_id": 5,
+            "event_type": "humidity_reading",
+            "event_value": "44",
+            "created_at": "2026-12-15 04:07:12"
+        },
+        {
+            "id": 46,
+            "device_id": 2,
+            "event_type": "motion_detected",
+            "event_value": "1",
+            "created_at": "2026-12-15 04:40:12"
+        },
+        {
+            "id": 47,
+            "device_id": 3,
+            "event_type": "state_changed",
+            "event_value": "on",
+            "created_at": "2026-12-15 05:29:12"
+        },
+        {
+            "id": 48,
+            "device_id": 5,
+            "event_type": "humidity_reading",
+            "event_value": "55",
+            "created_at": "2026-12-15 06:21:12"
+        },
+        {
+            "id": 49,
+            "device_id": 10,
+            "event_type": "temperature_reading",
+            "event_value": "70.9",
+            "created_at": "2026-12-15 07:01:12"
+        },
+        {
+            "id": 50,
+            "device_id": 10,
+            "event_type": "temperature_reading",
+            "event_value": "66.7",
+            "created_at": "2026-12-15 07:53:12"
+        },
+        {
+            "id": 51,
+            "device_id": 2,
+            "event_type": "motion_detected",
+            "event_value": "1",
+            "created_at": "2026-12-15 08:24:12"
+        },
+        {
+            "id": 52,
+            "device_id": 5,
+            "event_type": "temperature_reading",
+            "event_value": "21.3",
+            "created_at": "2026-12-15 09:16:12"
+        },
+        {
+            "id": 53,
+            "device_id": 2,
+            "event_type": "motion_detected",
+            "event_value": "1",
+            "created_at": "2026-12-15 10:02:12"
+        },
+        {
+            "id": 54,
+            "device_id": 5,
+            "event_type": "humidity_reading",
+            "event_value": "40",
+            "created_at": "2026-12-15 10:48:12"
+        },
+        {
+            "id": 55,
+            "device_id": 2,
+            "event_type": "motion_detected",
+            "event_value": "1",
+            "created_at": "2026-12-15 11:26:12"
+        },
+        {
+            "id": 56,
+            "device_id": 5,
+            "event_type": "humidity_reading",
+            "event_value": "40",
+            "created_at": "2026-12-15 12:07:12"
+        },
+        {
+            "id": 57,
+            "device_id": 7,
+            "event_type": "power_consumption_w",
+            "event_value": "12",
+            "created_at": "2026-12-15 13:04:12"
+        },
+        {
+            "id": 58,
+            "device_id": 7,
+            "event_type": "power_consumption_w",
+            "event_value": "578",
+            "created_at": "2026-12-15 13:41:12"
+        },
+        {
+            "id": 59,
+            "device_id": 10,
+            "event_type": "temperature_reading",
+            "event_value": "74.8",
+            "created_at": "2026-12-15 14:32:12"
+        },
+        {
+            "id": 60,
+            "device_id": 2,
+            "event_type": "motion_detected",
+            "event_value": "1",
+            "created_at": "2026-12-15 15:17:12"
+        },
+        {
+            "id": 61,
+            "device_id": 2,
+            "event_type": "motion_detected",
+            "event_value": "1",
+            "created_at": "2026-12-15 15:58:12"
+        },
+        {
+            "id": 62,
+            "device_id": 3,
+            "event_type": "state_changed",
+            "event_value": "off",
+            "created_at": "2026-12-15 16:38:12"
+        },
+        {
+            "id": 63,
+            "device_id": 5,
+            "event_type": "humidity_reading",
+            "event_value": "42",
+            "created_at": "2026-12-15 17:34:12"
+        },
+        {
+            "id": 64,
+            "device_id": 4,
+            "event_type": "state_changed",
+            "event_value": "off",
+            "created_at": "2026-12-15 18:05:12"
+        },
+        {
+            "id": 65,
+            "device_id": 2,
+            "event_type": "motion_detected",
+            "event_value": "1",
+            "created_at": "2026-12-15 18:56:12"
+        },
+        {
+            "id": 66,
+            "device_id": 7,
+            "event_type": "power_consumption_w",
+            "event_value": "512",
+            "created_at": "2026-12-15 19:53:12"
+        },
+        {
+            "id": 67,
+            "device_id": 5,
+            "event_type": "humidity_reading",
+            "event_value": "57",
+            "created_at": "2026-12-15 20:20:12"
+        },
+        {
+            "id": 68,
+            "device_id": 7,
+            "event_type": "power_consumption_w",
+            "event_value": "599",
+            "created_at": "2026-12-15 21:09:12"
+        },
+        {
+            "id": 69,
+            "device_id": 5,
+            "event_type": "temperature_reading",
+            "event_value": "23.6",
+            "created_at": "2026-12-15 21:51:12"
+        },
+        {
+            "id": 70,
+            "device_id": 5,
+            "event_type": "temperature_reading",
+            "event_value": "21.5",
+            "created_at": "2026-12-15 22:53:12"
+        },
+        {
+            "id": 71,
+            "device_id": 7,
+            "event_type": "power_consumption_w",
+            "event_value": "607",
+            "created_at": "2026-12-15 23:37:12"
+        },
+        {
+            "id": 72,
+            "device_id": 5,
+            "event_type": "humidity_reading",
+            "event_value": "52",
+            "created_at": "2026-12-16 00:04:12"
+        },
+        {
+            "id": 73,
+            "device_id": 3,
+            "event_type": "state_changed",
+            "event_value": "off",
+            "created_at": "2026-12-16 01:06:12"
+        },
+        {
+            "id": 74,
+            "device_id": 5,
+            "event_type": "humidity_reading",
+            "event_value": "37",
+            "created_at": "2026-12-16 01:53:12"
+        },
+        {
+            "id": 75,
+            "device_id": 7,
+            "event_type": "power_consumption_w",
+            "event_value": "274",
+            "created_at": "2026-12-16 02:33:12"
+        },
+        {
+            "id": 76,
+            "device_id": 5,
+            "event_type": "temperature_reading",
+            "event_value": "24.6",
+            "created_at": "2026-12-16 03:19:12"
+        },
+        {
+            "id": 77,
+            "device_id": 3,
+            "event_type": "state_changed",
+            "event_value": "off",
+            "created_at": "2026-12-16 03:58:12"
+        },
+        {
+            "id": 78,
+            "device_id": 10,
+            "event_type": "temperature_reading",
+            "event_value": "55.2",
+            "created_at": "2026-12-16 04:52:12"
+        },
+        {
+            "id": 79,
+            "device_id": 7,
+            "event_type": "power_consumption_w",
+            "event_value": "337",
+            "created_at": "2026-12-16 05:26:12"
+        },
+        {
+            "id": 80,
+            "device_id": 3,
+            "event_type": "state_changed",
+            "event_value": "on",
+            "created_at": "2026-12-16 06:20:12"
+        },
+        {
+            "id": 81,
+            "device_id": 5,
+            "event_type": "temperature_reading",
+            "event_value": "22.6",
+            "created_at": "2026-12-16 07:08:12"
+        },
+        {
+            "id": 82,
+            "device_id": 2,
+            "event_type": "motion_detected",
+            "event_value": "1",
+            "created_at": "2026-12-16 07:39:12"
+        },
+        {
+            "id": 83,
+            "device_id": 4,
+            "event_type": "state_changed",
+            "event_value": "on",
+            "created_at": "2026-12-16 08:28:12"
+        },
+        {
+            "id": 84,
+            "device_id": 10,
+            "event_type": "temperature_reading",
+            "event_value": "47.3",
+            "created_at": "2026-12-16 09:10:12"
+        },
+        {
+            "id": 85,
+            "device_id": 2,
+            "event_type": "motion_detected",
+            "event_value": "1",
+            "created_at": "2026-12-16 10:08:12"
+        },
+        {
+            "id": 86,
+            "device_id": 2,
+            "event_type": "motion_detected",
+            "event_value": "1",
+            "created_at": "2026-12-16 10:41:12"
+        },
+        {
+            "id": 87,
+            "device_id": 3,
+            "event_type": "state_changed",
+            "event_value": "off",
+            "created_at": "2026-12-16 11:30:12"
+        },
+        {
+            "id": 88,
+            "device_id": 5,
+            "event_type": "humidity_reading",
+            "event_value": "60",
+            "created_at": "2026-12-16 12:19:12"
+        },
+        {
+            "id": 89,
+            "device_id": 3,
+            "event_type": "state_changed",
+            "event_value": "off",
+            "created_at": "2026-12-16 12:58:12"
+        },
+        {
+            "id": 90,
+            "device_id": 5,
+            "event_type": "humidity_reading",
+            "event_value": "36",
+            "created_at": "2026-12-16 13:38:12"
+        },
+        {
+            "id": 91,
+            "device_id": 3,
+            "event_type": "state_changed",
+            "event_value": "off",
+            "created_at": "2026-12-16 14:35:12"
+        },
+        {
+            "id": 92,
+            "device_id": 10,
+            "event_type": "temperature_reading",
+            "event_value": "70.8",
+            "created_at": "2026-12-16 15:14:12"
+        },
+        {
+            "id": 93,
+            "device_id": 2,
+            "event_type": "motion_detected",
+            "event_value": "1",
+            "created_at": "2026-12-16 15:53:12"
+        },
+        {
+            "id": 94,
+            "device_id": 7,
+            "event_type": "power_consumption_w",
+            "event_value": "62",
+            "created_at": "2026-12-16 16:40:12"
+        },
+        {
+            "id": 95,
+            "device_id": 5,
+            "event_type": "temperature_reading",
+            "event_value": "23.3",
+            "created_at": "2026-12-16 17:20:12"
+        },
+        {
+            "id": 96,
+            "device_id": 2,
+            "event_type": "motion_detected",
+            "event_value": "1",
+            "created_at": "2026-12-16 18:14:12"
+        },
+        {
+            "id": 97,
+            "device_id": 3,
+            "event_type": "state_changed",
+            "event_value": "on",
+            "created_at": "2026-12-16 19:02:12"
+        },
+        {
+            "id": 98,
+            "device_id": 7,
+            "event_type": "power_consumption_w",
+            "event_value": "42",
+            "created_at": "2026-12-16 19:40:12"
+        },
+        {
+            "id": 99,
+            "device_id": 4,
+            "event_type": "state_changed",
+            "event_value": "off",
+            "created_at": "2026-12-16 20:25:12"
+        },
+        {
+            "id": 100,
+            "device_id": 5,
+            "event_type": "humidity_reading",
+            "event_value": "39",
+            "created_at": "2026-12-16 21:11:12"
+        },
+        {
+            "id": 101,
+            "device_id": 5,
+            "event_type": "temperature_reading",
+            "event_value": "23.5",
+            "created_at": "2026-12-16 22:01:12"
+        },
+        {
+            "id": 102,
+            "device_id": 5,
+            "event_type": "humidity_reading",
+            "event_value": "43",
+            "created_at": "2026-12-16 22:48:12"
+        },
+        {
+            "id": 103,
+            "device_id": 2,
+            "event_type": "motion_detected",
+            "event_value": "1",
+            "created_at": "2026-12-16 23:19:12"
+        },
+        {
+            "id": 104,
+            "device_id": 4,
+            "event_type": "state_changed",
+            "event_value": "off",
+            "created_at": "2026-12-17 00:04:12"
+        },
+        {
+            "id": 105,
+            "device_id": 7,
+            "event_type": "power_consumption_w",
+            "event_value": "408",
+            "created_at": "2026-12-17 01:04:12"
+        },
+        {
+            "id": 106,
+            "device_id": 3,
+            "event_type": "state_changed",
+            "event_value": "off",
+            "created_at": "2026-12-17 01:37:12"
+        },
+        {
+            "id": 107,
+            "device_id": 7,
+            "event_type": "power_consumption_w",
+            "event_value": "1054",
+            "created_at": "2026-12-17 02:38:12"
+        },
+        {
+            "id": 108,
+            "device_id": 3,
+            "event_type": "state_changed",
+            "event_value": "on",
+            "created_at": "2026-12-17 03:04:12"
+        },
+        {
+            "id": 109,
+            "device_id": 3,
+            "event_type": "state_changed",
+            "event_value": "off",
+            "created_at": "2026-12-17 03:54:12"
+        },
+        {
+            "id": 110,
+            "device_id": 4,
+            "event_type": "state_changed",
+            "event_value": "off",
+            "created_at": "2026-12-17 04:47:12"
+        },
+        {
+            "id": 111,
+            "device_id": 3,
+            "event_type": "state_changed",
+            "event_value": "off",
+            "created_at": "2026-12-17 05:33:12"
+        },
+        {
+            "id": 112,
+            "device_id": 5,
+            "event_type": "humidity_reading",
+            "event_value": "57",
+            "created_at": "2026-12-17 06:21:12"
+        },
+        {
+            "id": 113,
+            "device_id": 3,
+            "event_type": "state_changed",
+            "event_value": "on",
+            "created_at": "2026-12-17 07:01:12"
+        },
+        {
+            "id": 114,
+            "device_id": 4,
+            "event_type": "state_changed",
+            "event_value": "on",
+            "created_at": "2026-12-17 07:54:12"
+        },
+        {
+            "id": 115,
+            "device_id": 5,
+            "event_type": "temperature_reading",
+            "event_value": "25.7",
+            "created_at": "2026-12-17 08:32:12"
+        },
+        {
+            "id": 116,
+            "device_id": 5,
+            "event_type": "humidity_reading",
+            "event_value": "36",
+            "created_at": "2026-12-17 09:14:12"
+        },
+        {
+            "id": 117,
+            "device_id": 3,
+            "event_type": "state_changed",
+            "event_value": "on",
+            "created_at": "2026-12-17 10:09:12"
+        },
+        {
+            "id": 118,
+            "device_id": 5,
+            "event_type": "temperature_reading",
+            "event_value": "25.5",
+            "created_at": "2026-12-17 10:44:12"
+        },
+        {
+            "id": 119,
+            "device_id": 5,
+            "event_type": "humidity_reading",
+            "event_value": "49",
+            "created_at": "2026-12-17 11:25:12"
+        },
+        {
+            "id": 120,
+            "device_id": 5,
+            "event_type": "humidity_reading",
+            "event_value": "54",
+            "created_at": "2026-12-17 12:15:12"
+        },
+        {
+            "id": 121,
+            "device_id": 4,
+            "event_type": "state_changed",
+            "event_value": "off",
+            "created_at": "2026-12-17 13:05:12"
+        },
+        {
+            "id": 122,
+            "device_id": 2,
+            "event_type": "motion_detected",
+            "event_value": "1",
+            "created_at": "2026-12-17 13:49:12"
+        },
+        {
+            "id": 123,
+            "device_id": 4,
+            "event_type": "state_changed",
+            "event_value": "on",
+            "created_at": "2026-12-17 14:30:12"
+        },
+        {
+            "id": 124,
+            "device_id": 10,
+            "event_type": "temperature_reading",
+            "event_value": "73.4",
+            "created_at": "2026-12-17 15:22:12"
+        },
+        {
+            "id": 125,
+            "device_id": 7,
+            "event_type": "power_consumption_w",
+            "event_value": "725",
+            "created_at": "2026-12-17 16:07:12"
+        },
+        {
+            "id": 126,
+            "device_id": 10,
+            "event_type": "temperature_reading",
+            "event_value": "46.1",
+            "created_at": "2026-12-17 16:39:12"
+        },
+        {
+            "id": 127,
+            "device_id": 3,
+            "event_type": "state_changed",
+            "event_value": "on",
+            "created_at": "2026-12-17 17:32:12"
+        },
+        {
+            "id": 128,
+            "device_id": 5,
+            "event_type": "temperature_reading",
+            "event_value": "25.4",
+            "created_at": "2026-12-17 18:07:12"
+        },
+        {
+            "id": 129,
+            "device_id": 2,
+            "event_type": "motion_detected",
+            "event_value": "1",
+            "created_at": "2026-12-17 19:03:12"
+        },
+        {
+            "id": 130,
+            "device_id": 4,
+            "event_type": "state_changed",
+            "event_value": "on",
+            "created_at": "2026-12-17 19:43:12"
+        },
+        {
+            "id": 131,
+            "device_id": 2,
+            "event_type": "motion_detected",
+            "event_value": "1",
+            "created_at": "2026-12-17 20:29:12"
+        },
+        {
+            "id": 132,
+            "device_id": 2,
+            "event_type": "motion_detected",
+            "event_value": "1",
+            "created_at": "2026-12-17 21:12:12"
+        },
+        {
+            "id": 133,
+            "device_id": 4,
+            "event_type": "state_changed",
+            "event_value": "off",
+            "created_at": "2026-12-17 22:00:12"
+        },
+        {
+            "id": 134,
+            "device_id": 4,
+            "event_type": "state_changed",
+            "event_value": "on",
+            "created_at": "2026-12-17 22:49:12"
+        },
+        {
+            "id": 135,
+            "device_id": 3,
+            "event_type": "state_changed",
+            "event_value": "on",
+            "created_at": "2026-12-17 23:25:12"
+        },
+        {
+            "id": 136,
+            "device_id": 3,
+            "event_type": "state_changed",
+            "event_value": "off",
+            "created_at": "2026-12-18 00:16:12"
+        },
+        {
+            "id": 137,
+            "device_id": 5,
+            "event_type": "humidity_reading",
+            "event_value": "57",
+            "created_at": "2026-12-18 01:08:12"
+        },
+        {
+            "id": 138,
+            "device_id": 10,
+            "event_type": "temperature_reading",
+            "event_value": "59.1",
+            "created_at": "2026-12-18 01:46:12"
+        },
+        {
+            "id": 139,
+            "device_id": 3,
+            "event_type": "state_changed",
+            "event_value": "on",
+            "created_at": "2026-12-18 02:32:12"
+        },
+        {
+            "id": 140,
+            "device_id": 5,
+            "event_type": "temperature_reading",
+            "event_value": "24.7",
+            "created_at": "2026-12-18 03:17:12"
+        },
+        {
+            "id": 141,
+            "device_id": 3,
+            "event_type": "state_changed",
+            "event_value": "on",
+            "created_at": "2026-12-18 04:05:12"
+        },
+        {
+            "id": 142,
+            "device_id": 4,
+            "event_type": "state_changed",
+            "event_value": "off",
+            "created_at": "2026-12-18 04:41:12"
+        },
+        {
+            "id": 143,
+            "device_id": 3,
+            "event_type": "state_changed",
+            "event_value": "on",
+            "created_at": "2026-12-18 05:31:12"
+        },
+        {
+            "id": 144,
+            "device_id": 7,
+            "event_type": "power_consumption_w",
+            "event_value": "902",
+            "created_at": "2026-12-18 06:23:12"
+        },
+        {
+            "id": 145,
+            "device_id": 5,
+            "event_type": "temperature_reading",
+            "event_value": "23.9",
+            "created_at": "2026-12-18 07:04:12"
+        },
+        {
+            "id": 146,
+            "device_id": 7,
+            "event_type": "power_consumption_w",
+            "event_value": "1043",
+            "created_at": "2026-12-18 07:37:12"
+        },
+        {
+            "id": 147,
+            "device_id": 7,
+            "event_type": "power_consumption_w",
+            "event_value": "780",
+            "created_at": "2026-12-18 08:30:12"
+        },
+        {
+            "id": 148,
+            "device_id": 4,
+            "event_type": "state_changed",
+            "event_value": "off",
+            "created_at": "2026-12-18 09:18:12"
+        },
+        {
+            "id": 149,
+            "device_id": 4,
+            "event_type": "state_changed",
+            "event_value": "off",
+            "created_at": "2026-12-18 10:02:12"
+        },
+        {
+            "id": 150,
+            "device_id": 3,
+            "event_type": "state_changed",
+            "event_value": "off",
+            "created_at": "2026-12-18 10:46:12"
+        },
+        {
+            "id": 151,
+            "device_id": 7,
+            "event_type": "power_consumption_w",
+            "event_value": "963",
+            "created_at": "2026-12-18 11:20:12"
+        },
+        {
+            "id": 152,
+            "device_id": 7,
+            "event_type": "power_consumption_w",
+            "event_value": "317",
+            "created_at": "2026-12-18 12:07:12"
+        },
+        {
+            "id": 153,
+            "device_id": 7,
+            "event_type": "power_consumption_w",
+            "event_value": "83",
+            "created_at": "2026-12-18 12:57:12"
+        },
+        {
+            "id": 154,
+            "device_id": 5,
+            "event_type": "humidity_reading",
+            "event_value": "56",
+            "created_at": "2026-12-18 13:47:12"
+        },
+        {
+            "id": 155,
+            "device_id": 5,
+            "event_type": "temperature_reading",
+            "event_value": "23.3",
+            "created_at": "2026-12-18 14:28:12"
+        },
+        {
+            "id": 156,
+            "device_id": 2,
+            "event_type": "motion_detected",
+            "event_value": "1",
+            "created_at": "2026-12-18 15:23:12"
+        },
+        {
+            "id": 157,
+            "device_id": 7,
+            "event_type": "power_consumption_w",
+            "event_value": "501",
+            "created_at": "2026-12-18 15:53:12"
+        },
+        {
+            "id": 158,
+            "device_id": 5,
+            "event_type": "humidity_reading",
+            "event_value": "57",
+            "created_at": "2026-12-18 16:37:12"
+        },
+        {
+            "id": 159,
+            "device_id": 10,
+            "event_type": "temperature_reading",
+            "event_value": "53.0",
+            "created_at": "2026-12-18 17:35:12"
+        },
+        {
+            "id": 160,
+            "device_id": 4,
+            "event_type": "state_changed",
+            "event_value": "off",
+            "created_at": "2026-12-18 18:21:12"
+        },
+        {
+            "id": 161,
+            "device_id": 5,
+            "event_type": "temperature_reading",
+            "event_value": "24.3",
+            "created_at": "2026-12-18 19:00:12"
+        },
+        {
+            "id": 162,
+            "device_id": 5,
+            "event_type": "humidity_reading",
+            "event_value": "39",
+            "created_at": "2026-12-18 19:51:12"
+        },
+        {
+            "id": 163,
+            "device_id": 5,
+            "event_type": "humidity_reading",
+            "event_value": "46",
+            "created_at": "2026-12-18 20:20:12"
+        },
+        {
+            "id": 164,
+            "device_id": 2,
+            "event_type": "motion_detected",
+            "event_value": "1",
+            "created_at": "2026-12-18 21:04:12"
+        },
+        {
+            "id": 165,
+            "device_id": 5,
+            "event_type": "temperature_reading",
+            "event_value": "20.6",
+            "created_at": "2026-12-18 22:09:12"
+        },
+        {
+            "id": 166,
+            "device_id": 3,
+            "event_type": "state_changed",
+            "event_value": "on",
+            "created_at": "2026-12-18 22:38:12"
+        },
+        {
+            "id": 167,
+            "device_id": 5,
+            "event_type": "humidity_reading",
+            "event_value": "53",
+            "created_at": "2026-12-18 23:24:12"
+        },
+        {
+            "id": 168,
+            "device_id": 3,
+            "event_type": "state_changed",
+            "event_value": "on",
+            "created_at": "2026-12-19 00:04:12"
+        },
+        {
+            "id": 169,
+            "device_id": 2,
+            "event_type": "motion_detected",
+            "event_value": "1",
+            "created_at": "2026-12-19 00:54:12"
+        },
+        {
+            "id": 170,
+            "device_id": 5,
+            "event_type": "humidity_reading",
+            "event_value": "59",
+            "created_at": "2026-12-19 01:37:12"
+        },
+        {
+            "id": 171,
+            "device_id": 10,
+            "event_type": "temperature_reading",
+            "event_value": "71.2",
+            "created_at": "2026-12-19 02:32:12"
+        },
+        {
+            "id": 172,
+            "device_id": 3,
+            "event_type": "state_changed",
+            "event_value": "on",
+            "created_at": "2026-12-19 03:13:12"
+        },
+        {
+            "id": 173,
+            "device_id": 10,
+            "event_type": "temperature_reading",
+            "event_value": "51.9",
+            "created_at": "2026-12-19 04:03:12"
+        },
+        {
+            "id": 174,
+            "device_id": 10,
+            "event_type": "temperature_reading",
+            "event_value": "67.4",
+            "created_at": "2026-12-19 04:53:12"
+        },
+        {
+            "id": 175,
+            "device_id": 7,
+            "event_type": "power_consumption_w",
+            "event_value": "628",
+            "created_at": "2026-12-19 05:36:12"
+        },
+        {
+            "id": 176,
+            "device_id": 5,
+            "event_type": "temperature_reading",
+            "event_value": "20.9",
+            "created_at": "2026-12-19 06:04:12"
+        },
+        {
+            "id": 177,
+            "device_id": 5,
+            "event_type": "humidity_reading",
+            "event_value": "41",
+            "created_at": "2026-12-19 06:55:12"
+        },
+        {
+            "id": 178,
+            "device_id": 7,
+            "event_type": "power_consumption_w",
+            "event_value": "627",
+            "created_at": "2026-12-19 07:40:12"
+        },
+        {
+            "id": 179,
+            "device_id": 5,
+            "event_type": "temperature_reading",
+            "event_value": "21.1",
+            "created_at": "2026-12-19 08:28:12"
+        },
+        {
+            "id": 180,
+            "device_id": 2,
+            "event_type": "motion_detected",
+            "event_value": "1",
+            "created_at": "2026-12-19 09:08:12"
+        },
+        {
+            "id": 181,
+            "device_id": 4,
+            "event_type": "state_changed",
+            "event_value": "off",
+            "created_at": "2026-12-19 09:53:12"
+        },
+        {
+            "id": 182,
+            "device_id": 4,
+            "event_type": "state_changed",
+            "event_value": "on",
+            "created_at": "2026-12-19 10:47:12"
+        },
+        {
+            "id": 183,
+            "device_id": 7,
+            "event_type": "power_consumption_w",
+            "event_value": "1037",
+            "created_at": "2026-12-19 11:33:12"
+        },
+        {
+            "id": 184,
+            "device_id": 10,
+            "event_type": "temperature_reading",
+            "event_value": "47.4",
+            "created_at": "2026-12-19 12:05:12"
+        },
+        {
+            "id": 185,
+            "device_id": 10,
+            "event_type": "temperature_reading",
+            "event_value": "71.8",
+            "created_at": "2026-12-19 13:04:12"
+        },
+        {
+            "id": 186,
+            "device_id": 4,
+            "event_type": "state_changed",
+            "event_value": "off",
+            "created_at": "2026-12-19 13:52:12"
+        },
+        {
+            "id": 187,
+            "device_id": 5,
+            "event_type": "temperature_reading",
+            "event_value": "25.6",
+            "created_at": "2026-12-19 14:39:12"
+        },
+        {
+            "id": 188,
+            "device_id": 5,
+            "event_type": "temperature_reading",
+            "event_value": "23.2",
+            "created_at": "2026-12-19 15:20:12"
+        },
+        {
+            "id": 189,
+            "device_id": 4,
+            "event_type": "state_changed",
+            "event_value": "on",
+            "created_at": "2026-12-19 16:01:12"
+        },
+        {
+            "id": 190,
+            "device_id": 7,
+            "event_type": "power_consumption_w",
+            "event_value": "203",
+            "created_at": "2026-12-19 16:51:12"
+        },
+        {
+            "id": 191,
+            "device_id": 2,
+            "event_type": "motion_detected",
+            "event_value": "1",
+            "created_at": "2026-12-19 17:26:12"
+        },
+        {
+            "id": 192,
+            "device_id": 3,
+            "event_type": "state_changed",
+            "event_value": "on",
+            "created_at": "2026-12-19 18:08:12"
+        },
+        {
+            "id": 193,
+            "device_id": 2,
+            "event_type": "motion_detected",
+            "event_value": "1",
+            "created_at": "2026-12-19 19:00:12"
+        },
+        {
+            "id": 194,
+            "device_id": 2,
+            "event_type": "motion_detected",
+            "event_value": "1",
+            "created_at": "2026-12-19 19:53:12"
+        },
+        {
+            "id": 195,
+            "device_id": 4,
+            "event_type": "state_changed",
+            "event_value": "off",
+            "created_at": "2026-12-19 20:26:12"
+        },
+        {
+            "id": 196,
+            "device_id": 5,
+            "event_type": "temperature_reading",
+            "event_value": "20.7",
+            "created_at": "2026-12-19 21:20:12"
+        },
+        {
+            "id": 197,
+            "device_id": 2,
+            "event_type": "motion_detected",
+            "event_value": "1",
+            "created_at": "2026-12-19 21:58:12"
+        },
+        {
+            "id": 198,
+            "device_id": 5,
+            "event_type": "temperature_reading",
+            "event_value": "25.2",
+            "created_at": "2026-12-19 22:37:12"
+        },
+        {
+            "id": 199,
+            "device_id": 10,
+            "event_type": "temperature_reading",
+            "event_value": "56.6",
+            "created_at": "2026-12-19 23:22:12"
+        },
+        {
+            "id": 200,
+            "device_id": 4,
+            "event_type": "state_changed",
+            "event_value": "off",
+            "created_at": "2026-12-20 00:06:12"
+        }
+    ]
+}
